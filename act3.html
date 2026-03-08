@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js-oop2-activity3-static</title>
+</head>
+<body>
+
+      <h1>This is about OOP JAVASCRIPT static method</h1>
+      <p>A static method is a method that is called without creating an object of the class.It is created with a static keyword.</p>
+
+
+      <p id="hello"></p>
+      <p id="hello1"></p>
+      <p id="hi"></p>
+      <p id="welcome"></p>
+
+      <script>
+        class Greeting {
+
+            constructor(name) {
+                // This constructor is not necessary for static methods, but it's here for demonstration.
+                this.name = name;
+            }
+            static sayHello() {
+                return "Hello!";
+            }
+
+            static sayHi() {
+                return "Hi!";
+            }
+
+            static sayWelcome() {
+                return "Welcome!";
+            }
+
+            static sayHello1(greetingInstance) {
+                return `Hello, ${greetingInstance.name}!`;
+            }
+        }
+
+        let myName = new Greeting("Alice");
+
+        document.getElementById("hello").innerHTML = Greeting.sayHello();
+        document.getElementById("hi").innerHTML = Greeting.sayHi();
+        document.getElementById("welcome").innerHTML = Greeting.sayWelcome();
+        document.getElementById("hello1").innerHTML = Greeting.sayHello1(myName) 
+
+
+
+      </script>
+    
+</body>
+</html>
