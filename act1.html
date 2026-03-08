@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-OOP-Activity-1</title>
+</head>
+
+<body>
+
+    <p id="student1"></p>
+    <p id="student2"></p>
+
+    <script>
+
+        class Student {
+            constructor(name, yob) {
+                this.name = name;
+                this.yob = yob;
+            }
+
+            calculateAge() {
+                const currentYear = new Date().getFullYear();
+                return currentYear - this.yob;
+            }
+        }
+
+        const student1 = new Student("Alice", 2000);
+        const student2 = new Student("Bob", 1999);
+
+        document.getElementById("student1").innerHTML = student1.name + " is " + student1.calculateAge() + " years old.";
+        document.getElementById("student2").innerHTML = student2.name + " is " + student2.calculateAge() + " years old.";
+
+    </script>
+
+
+
+</body>
+
+</html>
